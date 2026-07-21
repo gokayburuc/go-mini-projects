@@ -7,6 +7,8 @@ This repository consists of small GO projects designed for learning the basics o
 ## MOC - Map Of Content
 
 - [Simple Calculator](/projects/01-simple-calculator/)
+- [Todo Manager CLI](/projects/02-todo-manager-cli/)
+- [URL Shorthener](/projects/03-url-shorthener/)
 
 ---
 

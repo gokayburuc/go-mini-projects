@@ -1,9 +1,11 @@
 package main
 
 import (
-	simplecalculator "go-mini-projects/projects/01-simple-calculator"
+	urlshorthener "go-mini-projects/projects/03-url-shorthener"
 )
 
 func main() {
-	simplecalculator.DeadSimpleCalculator()
+	// simplecalculator.DeadSimpleCalculator()
+	urlshorthener.ExecuteURLShorthener()
+
 }
