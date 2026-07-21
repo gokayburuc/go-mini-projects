@@ -8,10 +8,7 @@ This repository consists of small GO projects designed for learning the basics o
 
 - [Simple Calculator](/projects/01-simple-calculator/)
 - [Todo Manager CLI](/projects/02-todo-manager-cli/)
-<<<<<<< HEAD
 - [URL Shorthener](/projects/03-url-shorthener/)
-=======
->>>>>>> 1f9ee8406eba7908aa045f718d9d079c357064c7
 
 ---
 

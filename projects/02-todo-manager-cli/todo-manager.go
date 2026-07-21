@@ -65,19 +65,11 @@ func (tm *TaskManager) AddTask() {
 	name, _ := reader.ReadString('\n')
 	name = strings.TrimSpace(name)
 
-<<<<<<< HEAD
 	fmt.Print("Enter task detail")
 	detail, _ := reader.ReadString('\n')
 	detail = strings.TrimSpace(detail)
 
 	fmt.Print("Enter Task Topic:")
-=======
-	fmt.Println("Enter task detail:")
-	detail, _ := reader.ReadString('\n')
-	detail = strings.TrimSpace(detail)
-
-	fmt.Println("Enter Task Topic:\n")
->>>>>>> 1f9ee8406eba7908aa045f718d9d079c357064c7
 	topic, _ := reader.ReadString('\n')
 	topic = strings.TrimSpace(topic)
 
@@ -119,8 +111,6 @@ func (tm *TaskManager) ViewTask() {
 	fmt.Println("Task not found.")
 }
 
-<<<<<<< HEAD
-=======
 // ViewAllTasks views all tasks
 func (tm *TaskManager) ViewAllTasks() {
 	if len(tm.Tasks) == 0 {
@@ -133,7 +123,6 @@ func (tm *TaskManager) ViewAllTasks() {
 	}
 }
 
->>>>>>> 1f9ee8406eba7908aa045f718d9d079c357064c7
 // DeleteTask - Deletes a task by ID
 func (tm *TaskManager) DeleteTask() {
 	reader := bufio.NewReader(os.Stdin)
@@ -159,8 +148,6 @@ func (tm *TaskManager) DeleteTask() {
 
 	fmt.Println("Task not found.")
 }
-<<<<<<< HEAD
-=======
 
 // EditTask - Edits task a by ID
 func (tm *TaskManager) EditTask() {
@@ -292,4 +279,3 @@ func ExecuteTodoManagerCLI() {
 }
 
 // HACK: alternative writing - write without loop
->>>>>>> 1f9ee8406eba7908aa045f718d9d079c357064c7
