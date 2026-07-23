@@ -74,5 +74,10 @@ func ExecuteURLShorthener() {
 		ctx.Redirect(http.StatusMovedPermanently, originalURL)
 	})
 
+	// Runs on localhost:8080
 	r.Run(":8080")
 }
+
+// WARN: use curl to give arguments
+
+// TODO:
