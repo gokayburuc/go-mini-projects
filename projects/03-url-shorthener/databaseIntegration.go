@@ -4,6 +4,7 @@ import (
 	"database/sql"
 )
 
+// TODO: sql library check
 func initDB() (*sql.DB, error) {
 	connStr := "user=postgres dbname=url_shortener password=yourpassword sslmode=disable"
 	db, err := sql.Open("postgres", connStr)

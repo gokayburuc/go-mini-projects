@@ -10,11 +10,12 @@ func DeadSimpleCalculator() {
 	var num1, num2 float64
 	var operator string
 
-	// user input getting
+	// getting standart input from the user into a buffer
 	reader := bufio.NewReader(os.Stdin)
 
 	fmt.Println("=== Simple Go Calculator ===")
 
+	// creates endless loop
 	for {
 		fmt.Print("\nEnter first number: ")
 		fmt.Scanln(&num1)

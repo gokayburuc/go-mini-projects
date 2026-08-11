@@ -1,12 +1,17 @@
 package main
 
 import (
-	clifilemanager "go-mini-projects/projects/04-cli-file-manager"
+	markdowntocsv "go-mini-projects/projects/07-markdown-to-csv"
 )
 
 func main() {
 
-	const pathname string = "src"
+	// const pathname string = "src"
+	// clifilemanager.CreateNewDirectory(pathname)
 
-	clifilemanager.CreateNewDirectory(pathname)
+	// markdowntocsv.CSVConvert()
+
+	var filepath string = "src/sample.md"
+	markdowntocsv.TableFinder(filepath)
+
 }
